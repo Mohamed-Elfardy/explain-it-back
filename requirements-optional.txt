@@ -1,0 +1,6 @@
+# Optional: only needed for the local embedding backend.
+# The app runs with the Python standard library alone (lexical matcher).
+# All three are free; no account or key is involved.
+onnxruntime>=1.16
+tokenizers>=0.15
+huggingface_hub>=0.23

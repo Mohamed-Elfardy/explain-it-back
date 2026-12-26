@@ -1,0 +1,1730 @@
+{
+  "backend": "embedding",
+  "config": {
+    "agg": "max",
+    "use_wrong_idea": true
+  },
+  "engine": "Xenova/paraphrase-multilingual-MiniLM-L12-v2 (int8 ONNX)",
+  "seed": 13,
+  "thresholds": {
+    "tau": 0.63,
+    "tau_correct": 0.62,
+    "margin": 0.0
+  },
+  "objective": 23.25,
+  "calibration": {
+    "n": 37,
+    "accuracy": 0.7297,
+    "right": 27,
+    "wrong_confident": 1,
+    "miss_abstain": 7,
+    "n_confident": 23,
+    "confident_right": 22,
+    "precision_confident": 0.9565,
+    "abstain_rate": 0.3784,
+    "by_kind": {
+      "correct": {
+        "correct": 8,
+        "n": 10,
+        "acc": 0.8
+      },
+      "misconception": {
+        "correct": 14,
+        "n": 22,
+        "acc": 0.636
+      },
+      "vague": {
+        "correct": 5,
+        "n": 5,
+        "acc": 1.0
+      }
+    },
+    "per_concept": {
+      "photosynthesis": {
+        "correct": 6,
+        "n": 8,
+        "acc": 0.75
+      },
+      "equilibrium": {
+        "correct": 6,
+        "n": 7,
+        "acc": 0.857
+      },
+      "derivative": {
+        "correct": 5,
+        "n": 8,
+        "acc": 0.625
+      },
+      "newton2": {
+        "correct": 5,
+        "n": 8,
+        "acc": 0.625
+      },
+      "mitosis": {
+        "correct": 5,
+        "n": 6,
+        "acc": 0.833
+      }
+    },
+    "per_class_recall": {
+      "der_continuous_implies_diff": {
+        "hits": 1,
+        "support": 1
+      },
+      "der_equals_value": {
+        "hits": 0,
+        "support": 1
+      },
+      "der_sign_equals_value_sign": {
+        "hits": 1,
+        "support": 2
+      },
+      "eq_catalyst_yield": {
+        "hits": 0,
+        "support": 1
+      },
+      "eq_equal_amounts": {
+        "hits": 1,
+        "support": 1
+      },
+      "eq_heat_always_more_product": {
+        "hits": 1,
+        "support": 1
+      },
+      "eq_reaction_stops": {
+        "hits": 2,
+        "support": 2
+      },
+      "mit_cytokinesis_same": {
+        "hits": 0,
+        "support": 1
+      },
+      "mit_dna_in_prophase2": {
+        "hits": 2,
+        "support": 2
+      },
+      "mit_in_gametes": {
+        "hits": 1,
+        "support": 1
+      },
+      "n2_force_means_speed": {
+        "hits": 1,
+        "support": 2
+      },
+      "n2_mass_equals_weight": {
+        "hits": 1,
+        "support": 1
+      },
+      "n2_still_means_no_force": {
+        "hits": 0,
+        "support": 1
+      },
+      "ph_day_night_split": {
+        "hits": 1,
+        "support": 1
+      },
+      "ph_light_is_material": {
+        "hits": 1,
+        "support": 2
+      },
+      "ph_o2_from_co2": {
+        "hits": 1,
+        "support": 2
+      }
+    }
+  },
+  "report": {
+    "n": 37,
+    "accuracy": 0.7838,
+    "right": 29,
+    "wrong_confident": 0,
+    "miss_abstain": 7,
+    "n_confident": 17,
+    "confident_right": 17,
+    "precision_confident": 1.0,
+    "abstain_rate": 0.5405,
+    "by_kind": {
+      "misconception": {
+        "correct": 13,
+        "n": 20,
+        "acc": 0.65
+      },
+      "vague": {
+        "correct": 12,
+        "n": 12,
+        "acc": 1.0
+      },
+      "correct": {
+        "correct": 4,
+        "n": 5,
+        "acc": 0.8
+      }
+    },
+    "per_concept": {
+      "mitosis": {
+        "correct": 7,
+        "n": 8,
+        "acc": 0.875
+      },
+      "derivative": {
+        "correct": 5,
+        "n": 6,
+        "acc": 0.833
+      },
+      "equilibrium": {
+        "correct": 5,
+        "n": 9,
+        "acc": 0.556
+      },
+      "newton2": {
+        "correct": 6,
+        "n": 7,
+        "acc": 0.857
+      },
+      "photosynthesis": {
+        "correct": 6,
+        "n": 7,
+        "acc": 0.857
+      }
+    },
+    "per_class_recall": {
+      "der_continuous_implies_diff": {
+        "hits": 0,
+        "support": 1
+      },
+      "der_equals_value": {
+        "hits": 1,
+        "support": 1
+      },
+      "der_two_points": {
+        "hits": 2,
+        "support": 2
+      },
+      "eq_catalyst_yield": {
+        "hits": 0,
+        "support": 1
+      },
+      "eq_equal_amounts": {
+        "hits": 0,
+        "support": 1
+      },
+      "eq_heat_always_more_product": {
+        "hits": 1,
+        "support": 1
+      },
+      "eq_pressure_always": {
+        "hits": 1,
+        "support": 2
+      },
+      "mit_cytokinesis_same": {
+        "hits": 1,
+        "support": 1
+      },
+      "mit_four_cells": {
+        "hits": 2,
+        "support": 2
+      },
+      "mit_in_gametes": {
+        "hits": 0,
+        "support": 1
+      },
+      "n2_accel_along_motion": {
+        "hits": 2,
+        "support": 2
+      },
+      "n2_mass_equals_weight": {
+        "hits": 0,
+        "support": 1
+      },
+      "n2_still_means_no_force": {
+        "hits": 1,
+        "support": 1
+      },
+      "ph_day_night_split": {
+        "hits": 1,
+        "support": 1
+      },
+      "ph_food_from_soil": {
+        "hits": 1,
+        "support": 2
+      }
+    }
+  },
+  "full": {
+    "n": 74,
+    "accuracy": 0.7568,
+    "right": 56,
+    "wrong_confident": 1,
+    "miss_abstain": 14,
+    "n_confident": 40,
+    "confident_right": 39,
+    "precision_confident": 0.975,
+    "abstain_rate": 0.4595,
+    "by_kind": {
+      "misconception": {
+        "correct": 27,
+        "n": 42,
+        "acc": 0.643
+      },
+      "correct": {
+        "correct": 12,
+        "n": 15,
+        "acc": 0.8
+      },
+      "vague": {
+        "correct": 17,
+        "n": 17,
+        "acc": 1.0
+      }
+    },
+    "per_concept": {
+      "photosynthesis": {
+        "correct": 12,
+        "n": 15,
+        "acc": 0.8
+      },
+      "newton2": {
+        "correct": 11,
+        "n": 15,
+        "acc": 0.733
+      },
+      "equilibrium": {
+        "correct": 11,
+        "n": 16,
+        "acc": 0.688
+      },
+      "mitosis": {
+        "correct": 12,
+        "n": 14,
+        "acc": 0.857
+      },
+      "derivative": {
+        "correct": 10,
+        "n": 14,
+        "acc": 0.714
+      }
+    },
+    "per_class_recall": {
+      "der_continuous_implies_diff": {
+        "hits": 1,
+        "support": 2
+      },
+      "der_equals_value": {
+        "hits": 1,
+        "support": 2
+      },
+      "der_sign_equals_value_sign": {
+        "hits": 1,
+        "support": 2
+      },
+      "der_two_points": {
+        "hits": 2,
+        "support": 2
+      },
+      "eq_catalyst_yield": {
+        "hits": 0,
+        "support": 2
+      },
+      "eq_equal_amounts": {
+        "hits": 1,
+        "support": 2
+      },
+      "eq_heat_always_more_product": {
+        "hits": 2,
+        "support": 2
+      },
+      "eq_pressure_always": {
+        "hits": 1,
+        "support": 2
+      },
+      "eq_reaction_stops": {
+        "hits": 2,
+        "support": 2
+      },
+      "mit_cytokinesis_same": {
+        "hits": 1,
+        "support": 2
+      },
+      "mit_dna_in_prophase2": {
+        "hits": 2,
+        "support": 2
+      },
+      "mit_four_cells": {
+        "hits": 2,
+        "support": 2
+      },
+      "mit_in_gametes": {
+        "hits": 1,
+        "support": 2
+      },
+      "n2_accel_along_motion": {
+        "hits": 2,
+        "support": 2
+      },
+      "n2_force_means_speed": {
+        "hits": 1,
+        "support": 2
+      },
+      "n2_mass_equals_weight": {
+        "hits": 1,
+        "support": 2
+      },
+      "n2_still_means_no_force": {
+        "hits": 1,
+        "support": 2
+      },
+      "ph_day_night_split": {
+        "hits": 2,
+        "support": 2
+      },
+      "ph_food_from_soil": {
+        "hits": 1,
+        "support": 2
+      },
+      "ph_light_is_material": {
+        "hits": 1,
+        "support": 2
+      },
+      "ph_o2_from_co2": {
+        "hits": 1,
+        "support": 2
+      }
+    }
+  },
+  "report_rows": [
+    {
+      "id": "e040",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_in_gametes",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.569,
+      "text": "الميتوزي هو اللي بيعمل الحيوان المنوي والبويضة، وبينقل صفات الأب والأم.",
+      "ok": false
+    },
+    {
+      "id": "e068",
+      "concept_id": "derivative",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.2925,
+      "text": "المشتقة بتستخدم في الفيزياء عشان نعرف السرعة والتسارع من موضع الجسم.",
+      "ok": true
+    },
+    {
+      "id": "e049",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_equals_value",
+      "pred": "der_equals_value",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7633,
+      "text": "المشتقة عند نقطة هي قيمة الدالة عند النقطة، يعني f'(2) نعوض بـ2 في f ونطلع الناتج.",
+      "ok": true
+    },
+    {
+      "id": "e037",
+      "concept_id": "equilibrium",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3358,
+      "text": "لوشاتلييه بيقول إن النظام بيقاوم أي تغيير بيحصل عليه، وده مهم في الكيمياء.",
+      "ok": true
+    },
+    {
+      "id": "e036",
+      "concept_id": "equilibrium",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.8219,
+      "text": "لو رفعنا الحرارة في تفاعل طارد للحرارة، الاتزان بيروح ناحية المتفاعلات لأن الحرارة تعتبر ناتج.",
+      "ok": true
+    },
+    {
+      "id": "e032",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_heat_always_more_product",
+      "pred": "eq_heat_always_more_product",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7745,
+      "text": "الحرارة بتزود معدل التفاعل الأمامي فالاتزان بيتحرك ناحية النواتج دايماً.",
+      "ok": true
+    },
+    {
+      "id": "e015",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_still_means_no_force",
+      "pred": "n2_still_means_no_force",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7023,
+      "text": "الحاجة اللي قاعدة على الأرض ساكنة مفيش عليها قوى، لأن لو كان عليها قوة كانت اتحركت.",
+      "ok": true
+    },
+    {
+      "id": "e023",
+      "concept_id": "newton2",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3951,
+      "text": "قانون نيوتن التاني من أهم قوانين الميكانيكا وبيشرح حركة الأجسام في الحياة اليومية.",
+      "ok": true
+    },
+    {
+      "id": "e052",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_two_points",
+      "pred": "der_two_points",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8732,
+      "text": "المشتقة بتدينا الميل بين أي نقطتين على المنحنى، زي الوتر كده.",
+      "ok": true
+    },
+    {
+      "id": "e061",
+      "concept_id": "photosynthesis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3816,
+      "text": "أنا فاكر إن البناء الضوئي مهم للبيئة والنبات، بس مش فاكر الخطوات بالظبط.",
+      "ok": true
+    },
+    {
+      "id": "e062",
+      "concept_id": "newton2",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5247,
+      "text": "قانون نيوتن التاني بيقول إن فيه علاقة بين القوة والحركة، وده اللي بيخلي الأجسام تتحرك.",
+      "ok": true
+    },
+    {
+      "id": "e048",
+      "concept_id": "mitosis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5558,
+      "text": "الانقسام الميتوزي مهم للنمو وبيحصل في خلايا الجسم، بس الأطوار مش حافظها.",
+      "ok": true
+    },
+    {
+      "id": "e069",
+      "concept_id": "derivative",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3126,
+      "text": "المشتقة ليها قواعد زي قاعدة الضرب والقسمة وبنستخدمها في حل المسائل.",
+      "ok": true
+    },
+    {
+      "id": "e067",
+      "concept_id": "mitosis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5921,
+      "text": "الانقسام مهم للنمو ولتجديد الخلايا التالفة، وده اللي أعرفه عن الموضوع.",
+      "ok": true
+    },
+    {
+      "id": "e051",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_two_points",
+      "pred": "der_two_points",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8244,
+      "text": "المشتقة هي الميل بين نقطتين، بنقسم التغير في y على التغير في x.",
+      "ok": true
+    },
+    {
+      "id": "e006",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_day_night_split",
+      "pred": "ph_day_night_split",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7076,
+      "text": "النهار للنبات بناء ضوئي والليل للتنفس، عشان كده مينفعش الاتنين يحصلوا في نفس الوقت.",
+      "ok": true
+    },
+    {
+      "id": "e066",
+      "concept_id": "mitosis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5834,
+      "text": "الميتوزي ليه أطوار كتير وكل طور ليه اسم، وأنا مش فاكرهم كلهم.",
+      "ok": true
+    },
+    {
+      "id": "e060",
+      "concept_id": "photosynthesis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5716,
+      "text": "البناء الضوئي بتحصل في الورقة وبتحتاج كلوروفيل، وساعات بتتأثر بالحرارة والضوء.",
+      "ok": true
+    },
+    {
+      "id": "e018",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_accel_along_motion",
+      "pred": "n2_accel_along_motion",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6684,
+      "text": "أي حاجة بتتحرك ليها تسارع موجب، والتباطؤ ده تسارع صغير مش عكسي.",
+      "ok": true
+    },
+    {
+      "id": "e001",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_food_from_soil",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5011,
+      "text": "هو النبات أصلاً مش بياكل، هو بيشرب المية وبياخد الأكل اللي في الطين.",
+      "ok": false
+    },
+    {
+      "id": "e039",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_four_cells",
+      "pred": "mit_four_cells",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7448,
+      "text": "الميتوزي بيطلع أربع خلايا بنفس الشكل، عشان كده بيستخدم في التكاثر.",
+      "ok": true
+    },
+    {
+      "id": "e044",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_cytokinesis_same",
+      "pred": "mit_cytokinesis_same",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7922,
+      "text": "انقسام السيتوبلازم بيحصل بنفس الطريقة في النبات والحيوان، الخلية بتتقفل من النص.",
+      "ok": true
+    },
+    {
+      "id": "e054",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_continuous_implies_diff",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4718,
+      "text": "أنا فاهم إن كل دالة متصلة بتتشتق، لأن مفيش قفزة أو قطع فيها.",
+      "ok": false
+    },
+    {
+      "id": "e009",
+      "concept_id": "photosynthesis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.8185,
+      "text": "النبات بياخد مية وثاني أكسيد كربون ويستخدم ضوء الشمس عشان يعمل سكر، والأكسجين بيطلع من تحلل المية.",
+      "ok": true
+    },
+    {
+      "id": "e065",
+      "concept_id": "equilibrium",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.2964,
+      "text": "مبدأ لوشاتلييه مهم في الصناعة عشان بيحسّن إنتاج المواد، وده اللي فاكره.",
+      "ok": true
+    },
+    {
+      "id": "e002",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_food_from_soil",
+      "pred": "ph_food_from_soil",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7231,
+      "text": "السماد اللي بنحطه في الأرض هو غذاء النبات، الجذور بتمتصه وخلاص كده أكل.",
+      "ok": true
+    },
+    {
+      "id": "e073",
+      "concept_id": "mitosis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.6581,
+      "text": "الميتوزي بيحافظ على عدد الكروموسومات، والأمشاج بتتعمل بالميوزي اللي بينصّف العدد.",
+      "ok": true
+    },
+    {
+      "id": "e028",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_catalyst_yield",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.613,
+      "text": "الكاتاليز بيقلل وقت التفاعل فبيطلع لنا كمية أكبر من الناتج في الآخر.",
+      "ok": false
+    },
+    {
+      "id": "e010",
+      "concept_id": "photosynthesis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.6559,
+      "text": "الجذور بتاخد مية وأملاح معدنية، والكربون جاي من الهوا، والضوء بيدي الطاقة اللي بتتخزن في السكر.",
+      "ok": true
+    },
+    {
+      "id": "e017",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_accel_along_motion",
+      "pred": "n2_accel_along_motion",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7518,
+      "text": "التسارع بيبقى في نفس اتجاه السرعة دايماً، يعني لو بتفرمل يبقى التسارع لقدام بس أقل.",
+      "ok": true
+    },
+    {
+      "id": "e072",
+      "concept_id": "equilibrium",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4979,
+      "text": "عند الاتزان المعدلين متساويين، ولو غيرنا الحرارة أو الضغط أو التركيز النظام بيرد ويوصل لاتزان جديد.",
+      "ok": false
+    },
+    {
+      "id": "e029",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_pressure_always",
+      "pred": "eq_pressure_always",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6808,
+      "text": "أي ضغط على التفاعل بيحركه ناحية الحجم الأصغر، دي القاعدة وبتتطبق على كل التفاعلات.",
+      "ok": true
+    },
+    {
+      "id": "e019",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_mass_equals_weight",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.429,
+      "text": "وزني 70 كيلو، والكتلة هي نفسها الوزن، الاتنين بيقيسوا كمية المادة في الجسم.",
+      "ok": false
+    },
+    {
+      "id": "e030",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_pressure_always",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.6057,
+      "text": "لو زودنا الضغط في تفاعل كل مواده صلبة، الاتزان هيتحرك ناحية المادة اللي حجمها أقل.",
+      "ok": false
+    },
+    {
+      "id": "e024",
+      "concept_id": "newton2",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4778,
+      "text": "هو بيقول إن القوة والكتلة والتسارع مرتبطين ببعض في معادلة واحدة، وده اللي فاكره.",
+      "ok": true
+    },
+    {
+      "id": "e038",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_four_cells",
+      "pred": "mit_four_cells",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7865,
+      "text": "الانقسام الميتوزي بيطلع 4 خلايا، كل واحدة فيها نص عدد الكروموسومات.",
+      "ok": true
+    },
+    {
+      "id": "e034",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_equal_amounts",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4133,
+      "text": "لما الكميات اللي داخلة تساوي الكميات اللي طالعة يبقى ده الاتزان.",
+      "ok": false
+    }
+  ],
+  "full_rows": [
+    {
+      "id": "e001",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_food_from_soil",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5011,
+      "text": "هو النبات أصلاً مش بياكل، هو بيشرب المية وبياخد الأكل اللي في الطين.",
+      "ok": false
+    },
+    {
+      "id": "e002",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_food_from_soil",
+      "pred": "ph_food_from_soil",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7231,
+      "text": "السماد اللي بنحطه في الأرض هو غذاء النبات، الجذور بتمتصه وخلاص كده أكل.",
+      "ok": true
+    },
+    {
+      "id": "e003",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_o2_from_co2",
+      "pred": "ph_o2_from_co2",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8045,
+      "text": "ثاني أكسيد الكربون جزيء فيه كربون وأكسجين، النبات بياخد الكربون ويعمل بيه السكر ويرمي الأكسجين الزيادة.",
+      "ok": true
+    },
+    {
+      "id": "e004",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_o2_from_co2",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.6258,
+      "text": "الأكسجين اللي بيطلع من الورقة هو نفس الأكسجين اللي كان متحد بالكربون في الغاز.",
+      "ok": false
+    },
+    {
+      "id": "e005",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_day_night_split",
+      "pred": "ph_day_night_split",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6892,
+      "text": "بالليل النبات بيتنفس زي الإنسان، وفي الصبح لما الشمس تطلع يبدأ يعمل أكل ويطلع أكسجين.",
+      "ok": true
+    },
+    {
+      "id": "e006",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_day_night_split",
+      "pred": "ph_day_night_split",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7076,
+      "text": "النهار للنبات بناء ضوئي والليل للتنفس، عشان كده مينفعش الاتنين يحصلوا في نفس الوقت.",
+      "ok": true
+    },
+    {
+      "id": "e007",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_light_is_material",
+      "pred": "ph_light_is_material",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8531,
+      "text": "الورقة بتزيد وزنها في النور لأن الضوء نفسه بيتحول لمادة جواها.",
+      "ok": true
+    },
+    {
+      "id": "e008",
+      "concept_id": "photosynthesis",
+      "kind": "misconception",
+      "gold": "ph_light_is_material",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5851,
+      "text": "أنا فاهم إن الضوء عنصر من عناصر التفاعل زي المية وثاني أكسيد الكربون، بيدخل ويتحول لسكر.",
+      "ok": false
+    },
+    {
+      "id": "e009",
+      "concept_id": "photosynthesis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.8185,
+      "text": "النبات بياخد مية وثاني أكسيد كربون ويستخدم ضوء الشمس عشان يعمل سكر، والأكسجين بيطلع من تحلل المية.",
+      "ok": true
+    },
+    {
+      "id": "e010",
+      "concept_id": "photosynthesis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.6559,
+      "text": "الجذور بتاخد مية وأملاح معدنية، والكربون جاي من الهوا، والضوء بيدي الطاقة اللي بتتخزن في السكر.",
+      "ok": true
+    },
+    {
+      "id": "e011",
+      "concept_id": "photosynthesis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.6014,
+      "text": "البناء الضوئي مهم جداً للنبات وبيخليه يعيش ويكبر ويدينا الأكسجين اللي بنتنفسه.",
+      "ok": true
+    },
+    {
+      "id": "e012",
+      "concept_id": "photosynthesis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4599,
+      "text": "هي عملية بتحصل في الورقة وبتحتاج شمس ومية وبتطلع أكسجين وسكر، بس مش فاكر التفاصيل.",
+      "ok": true
+    },
+    {
+      "id": "e013",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_force_means_speed",
+      "pred": "n2_force_means_speed",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6462,
+      "text": "لما القوة تزيد السرعة تزيد على طول، عشان كده العربية اللي موتورها أقوى بتجري أسرع.",
+      "ok": true
+    },
+    {
+      "id": "e014",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_force_means_speed",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5896,
+      "text": "أنا عارف إن F=ma بس أنا فاهم إن a دي السرعة، يعني القوة بتحدد السرعة اللي الجسم بيوصلها.",
+      "ok": false
+    },
+    {
+      "id": "e015",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_still_means_no_force",
+      "pred": "n2_still_means_no_force",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7023,
+      "text": "الحاجة اللي قاعدة على الأرض ساكنة مفيش عليها قوى، لأن لو كان عليها قوة كانت اتحركت.",
+      "ok": true
+    },
+    {
+      "id": "e016",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_still_means_no_force",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.2937,
+      "text": "لما بحط الموبايل على الترابيزة، هو ثابت فمفيش قوى بتأثر عليه.",
+      "ok": false
+    },
+    {
+      "id": "e017",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_accel_along_motion",
+      "pred": "n2_accel_along_motion",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7518,
+      "text": "التسارع بيبقى في نفس اتجاه السرعة دايماً، يعني لو بتفرمل يبقى التسارع لقدام بس أقل.",
+      "ok": true
+    },
+    {
+      "id": "e018",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_accel_along_motion",
+      "pred": "n2_accel_along_motion",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6684,
+      "text": "أي حاجة بتتحرك ليها تسارع موجب، والتباطؤ ده تسارع صغير مش عكسي.",
+      "ok": true
+    },
+    {
+      "id": "e019",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_mass_equals_weight",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.429,
+      "text": "وزني 70 كيلو، والكتلة هي نفسها الوزن، الاتنين بيقيسوا كمية المادة في الجسم.",
+      "ok": false
+    },
+    {
+      "id": "e020",
+      "concept_id": "newton2",
+      "kind": "misconception",
+      "gold": "n2_mass_equals_weight",
+      "pred": "n2_mass_equals_weight",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8004,
+      "text": "لو رحت القمر وزني هيقل، يعني كتلتي هتقل، لأن الجاذبية هناك أقل.",
+      "ok": true
+    },
+    {
+      "id": "e021",
+      "concept_id": "newton2",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.8917,
+      "text": "القوة المحصلة بتحدد التسارع، لو الجسم بسرعة ثابتة يبقى محصلة القوى صفر حتى لو سرعته عالية.",
+      "ok": true
+    },
+    {
+      "id": "e022",
+      "concept_id": "newton2",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.6454,
+      "text": "الوزن قوة بالنيوتن وبيتغير مع الجاذبية، والكتلة بالكيلوجرام وثابتة في أي مكان.",
+      "ok": true
+    },
+    {
+      "id": "e023",
+      "concept_id": "newton2",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3951,
+      "text": "قانون نيوتن التاني من أهم قوانين الميكانيكا وبيشرح حركة الأجسام في الحياة اليومية.",
+      "ok": true
+    },
+    {
+      "id": "e024",
+      "concept_id": "newton2",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4778,
+      "text": "هو بيقول إن القوة والكتلة والتسارع مرتبطين ببعض في معادلة واحدة، وده اللي فاكره.",
+      "ok": true
+    },
+    {
+      "id": "e025",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_reaction_stops",
+      "pred": "eq_reaction_stops",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7006,
+      "text": "لما التفاعل يوصل اتزان بيقف خالص، التركيزات بتثبت فمفيش حاجة بتحصل بعد كده.",
+      "ok": true
+    },
+    {
+      "id": "e026",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_reaction_stops",
+      "pred": "eq_reaction_stops",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6522,
+      "text": "الاتزان هو نهاية التفاعل، المتفاعلات خلصت أو النواتج اتملت والتفاعل وقف.",
+      "ok": true
+    },
+    {
+      "id": "e027",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_catalyst_yield",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5738,
+      "text": "لو عايزين ناتج أكتر بنحط كاتاليز، لأنه بيخلي تفاعل أكتر يحصل في نفس الوقت.",
+      "ok": false
+    },
+    {
+      "id": "e028",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_catalyst_yield",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.613,
+      "text": "الكاتاليز بيقلل وقت التفاعل فبيطلع لنا كمية أكبر من الناتج في الآخر.",
+      "ok": false
+    },
+    {
+      "id": "e029",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_pressure_always",
+      "pred": "eq_pressure_always",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6808,
+      "text": "أي ضغط على التفاعل بيحركه ناحية الحجم الأصغر، دي القاعدة وبتتطبق على كل التفاعلات.",
+      "ok": true
+    },
+    {
+      "id": "e030",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_pressure_always",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.6057,
+      "text": "لو زودنا الضغط في تفاعل كل مواده صلبة، الاتزان هيتحرك ناحية المادة اللي حجمها أقل.",
+      "ok": false
+    },
+    {
+      "id": "e031",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_heat_always_more_product",
+      "pred": "eq_heat_always_more_product",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7202,
+      "text": "لما نرفع الحرارة التفاعل بيبقى أسرع فالناتج بيزيد، وده بيحصل في كل التفاعلات.",
+      "ok": true
+    },
+    {
+      "id": "e032",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_heat_always_more_product",
+      "pred": "eq_heat_always_more_product",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7745,
+      "text": "الحرارة بتزود معدل التفاعل الأمامي فالاتزان بيتحرك ناحية النواتج دايماً.",
+      "ok": true
+    },
+    {
+      "id": "e033",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_equal_amounts",
+      "pred": "eq_equal_amounts",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.73,
+      "text": "الاتزان معناه إن تركيز المتفاعلات يساوي تركيز النواتج، يعني نص ونص.",
+      "ok": true
+    },
+    {
+      "id": "e034",
+      "concept_id": "equilibrium",
+      "kind": "misconception",
+      "gold": "eq_equal_amounts",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4133,
+      "text": "لما الكميات اللي داخلة تساوي الكميات اللي طالعة يبقى ده الاتزان.",
+      "ok": false
+    },
+    {
+      "id": "e035",
+      "concept_id": "equilibrium",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.7472,
+      "text": "الاتزان ديناميكي، المعدلين متساويين والتركيزات ثابتة، لكن التفاعل لسه شغال في الاتجاهين.",
+      "ok": true
+    },
+    {
+      "id": "e036",
+      "concept_id": "equilibrium",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.8219,
+      "text": "لو رفعنا الحرارة في تفاعل طارد للحرارة، الاتزان بيروح ناحية المتفاعلات لأن الحرارة تعتبر ناتج.",
+      "ok": true
+    },
+    {
+      "id": "e037",
+      "concept_id": "equilibrium",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3358,
+      "text": "لوشاتلييه بيقول إن النظام بيقاوم أي تغيير بيحصل عليه، وده مهم في الكيمياء.",
+      "ok": true
+    },
+    {
+      "id": "e038",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_four_cells",
+      "pred": "mit_four_cells",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7865,
+      "text": "الانقسام الميتوزي بيطلع 4 خلايا، كل واحدة فيها نص عدد الكروموسومات.",
+      "ok": true
+    },
+    {
+      "id": "e039",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_four_cells",
+      "pred": "mit_four_cells",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7448,
+      "text": "الميتوزي بيطلع أربع خلايا بنفس الشكل، عشان كده بيستخدم في التكاثر.",
+      "ok": true
+    },
+    {
+      "id": "e040",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_in_gametes",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.569,
+      "text": "الميتوزي هو اللي بيعمل الحيوان المنوي والبويضة، وبينقل صفات الأب والأم.",
+      "ok": false
+    },
+    {
+      "id": "e041",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_in_gametes",
+      "pred": "mit_in_gametes",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7154,
+      "text": "الخلايا الجنسية بتتقسم بالانقسام الميتوزي عشان الصفات تفضل زي ما هي.",
+      "ok": true
+    },
+    {
+      "id": "e042",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_dna_in_prophase2",
+      "pred": "mit_dna_in_prophase2",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8963,
+      "text": "الكروموسومات بتتضاعف في الطور التمهيدي التاني قبل ما تروح للاستوائي.",
+      "ok": true
+    },
+    {
+      "id": "e043",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_dna_in_prophase2",
+      "pred": "mit_dna_in_prophase2",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8019,
+      "text": "التضاعف بيحصل في أول طور من الميتوزي، وده التمهيدي التاني بعد ما الكروموسومات تترتب.",
+      "ok": true
+    },
+    {
+      "id": "e044",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_cytokinesis_same",
+      "pred": "mit_cytokinesis_same",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7922,
+      "text": "انقسام السيتوبلازم بيحصل بنفس الطريقة في النبات والحيوان، الخلية بتتقفل من النص.",
+      "ok": true
+    },
+    {
+      "id": "e045",
+      "concept_id": "mitosis",
+      "kind": "misconception",
+      "gold": "mit_cytokinesis_same",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.759,
+      "text": "الخلية النباتية والحيوانية الاتنين بيتعمل فيهم حلقة انقباضية بتقسم الخلية نصين.",
+      "ok": false
+    },
+    {
+      "id": "e046",
+      "concept_id": "mitosis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.8769,
+      "text": "الميتوزي بيطلع خليتين بنفس العدد 2n، والميوزي هو اللي بيطلع أربع خلايا بنص العدد.",
+      "ok": true
+    },
+    {
+      "id": "e047",
+      "concept_id": "mitosis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.7183,
+      "text": "الـDNA بيتضاعف في الطور البيني قبل الانقسام، والنبات بيعمل صفيحة خلوية لأن جداره صلب.",
+      "ok": true
+    },
+    {
+      "id": "e048",
+      "concept_id": "mitosis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5558,
+      "text": "الانقسام الميتوزي مهم للنمو وبيحصل في خلايا الجسم، بس الأطوار مش حافظها.",
+      "ok": true
+    },
+    {
+      "id": "e049",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_equals_value",
+      "pred": "der_equals_value",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7633,
+      "text": "المشتقة عند نقطة هي قيمة الدالة عند النقطة، يعني f'(2) نعوض بـ2 في f ونطلع الناتج.",
+      "ok": true
+    },
+    {
+      "id": "e050",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_equals_value",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4478,
+      "text": "المشتقة هي نفس f بس بشكل تاني، فبتطلع نفس الرقم في الآخر.",
+      "ok": false
+    },
+    {
+      "id": "e051",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_two_points",
+      "pred": "der_two_points",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8244,
+      "text": "المشتقة هي الميل بين نقطتين، بنقسم التغير في y على التغير في x.",
+      "ok": true
+    },
+    {
+      "id": "e052",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_two_points",
+      "pred": "der_two_points",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.8732,
+      "text": "المشتقة بتدينا الميل بين أي نقطتين على المنحنى، زي الوتر كده.",
+      "ok": true
+    },
+    {
+      "id": "e053",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_continuous_implies_diff",
+      "pred": "der_continuous_implies_diff",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.7458,
+      "text": "طالما الدالة متصلة عند نقطة يبقى ليها مشتقة عندها، الاتصال كفاية.",
+      "ok": true
+    },
+    {
+      "id": "e054",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_continuous_implies_diff",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4718,
+      "text": "أنا فاهم إن كل دالة متصلة بتتشتق، لأن مفيش قفزة أو قطع فيها.",
+      "ok": false
+    },
+    {
+      "id": "e055",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_sign_equals_value_sign",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.6138,
+      "text": "لو المشتقة سالبة يبقى الدالة قيمتها سالبة، لأن الميل سالب معناها تحت الصفر.",
+      "ok": false
+    },
+    {
+      "id": "e056",
+      "concept_id": "derivative",
+      "kind": "misconception",
+      "gold": "der_sign_equals_value_sign",
+      "pred": "der_sign_equals_value_sign",
+      "outcome": "misconception",
+      "reason": "matched_misconception",
+      "score": 0.6566,
+      "text": "المشتقة السالبة بتقولي إن الدالة تحت محور x عند النقطة دي.",
+      "ok": true
+    },
+    {
+      "id": "e057",
+      "concept_id": "derivative",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.9533,
+      "text": "المشتقة هي ميل المماس عند نقطة، وبتدينا معدل التغير مش قيمة الدالة.",
+      "ok": true
+    },
+    {
+      "id": "e058",
+      "concept_id": "derivative",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.7281,
+      "text": "الدالة |x| متصلة عند صفر بس مش قابلة للاشتقاق، لأن الميل من اليمين غير الميل من الشمال.",
+      "ok": true
+    },
+    {
+      "id": "e059",
+      "concept_id": "derivative",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.182,
+      "text": "المشتقة موضوع كبير في الرياضة وليها قواعد كتير، وأنا لسه بذاكرها.",
+      "ok": true
+    },
+    {
+      "id": "e060",
+      "concept_id": "photosynthesis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5716,
+      "text": "البناء الضوئي بتحصل في الورقة وبتحتاج كلوروفيل، وساعات بتتأثر بالحرارة والضوء.",
+      "ok": true
+    },
+    {
+      "id": "e061",
+      "concept_id": "photosynthesis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3816,
+      "text": "أنا فاكر إن البناء الضوئي مهم للبيئة والنبات، بس مش فاكر الخطوات بالظبط.",
+      "ok": true
+    },
+    {
+      "id": "e062",
+      "concept_id": "newton2",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5247,
+      "text": "قانون نيوتن التاني بيقول إن فيه علاقة بين القوة والحركة، وده اللي بيخلي الأجسام تتحرك.",
+      "ok": true
+    },
+    {
+      "id": "e063",
+      "concept_id": "newton2",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4902,
+      "text": "التسارع والكتلة والقوة حاجات ليها علاقة ببعض، ونيوتن هو اللي اكتشف العلاقة دي.",
+      "ok": true
+    },
+    {
+      "id": "e064",
+      "concept_id": "equilibrium",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.598,
+      "text": "الاتزان حاجة بتحصل في التفاعلات الانعكاسية وليها علاقة بالحرارة والضغط.",
+      "ok": true
+    },
+    {
+      "id": "e065",
+      "concept_id": "equilibrium",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.2964,
+      "text": "مبدأ لوشاتلييه مهم في الصناعة عشان بيحسّن إنتاج المواد، وده اللي فاكره.",
+      "ok": true
+    },
+    {
+      "id": "e066",
+      "concept_id": "mitosis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5834,
+      "text": "الميتوزي ليه أطوار كتير وكل طور ليه اسم، وأنا مش فاكرهم كلهم.",
+      "ok": true
+    },
+    {
+      "id": "e067",
+      "concept_id": "mitosis",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.5921,
+      "text": "الانقسام مهم للنمو ولتجديد الخلايا التالفة، وده اللي أعرفه عن الموضوع.",
+      "ok": true
+    },
+    {
+      "id": "e068",
+      "concept_id": "derivative",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.2925,
+      "text": "المشتقة بتستخدم في الفيزياء عشان نعرف السرعة والتسارع من موضع الجسم.",
+      "ok": true
+    },
+    {
+      "id": "e069",
+      "concept_id": "derivative",
+      "kind": "vague",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3126,
+      "text": "المشتقة ليها قواعد زي قاعدة الضرب والقسمة وبنستخدمها في حل المسائل.",
+      "ok": true
+    },
+    {
+      "id": "e070",
+      "concept_id": "photosynthesis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.6701,
+      "text": "النبات بيصنع السكر بنفسه، والمواد الخام جاية من الهوا والمية، والضوء بيدي الطاقة.",
+      "ok": true
+    },
+    {
+      "id": "e071",
+      "concept_id": "newton2",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.6294,
+      "text": "القوة بتغير السرعة بمقدار واتجاه، والكتلة هي اللي بتقاوم التغيير ده.",
+      "ok": false
+    },
+    {
+      "id": "e072",
+      "concept_id": "equilibrium",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.4979,
+      "text": "عند الاتزان المعدلين متساويين، ولو غيرنا الحرارة أو الضغط أو التركيز النظام بيرد ويوصل لاتزان جديد.",
+      "ok": false
+    },
+    {
+      "id": "e073",
+      "concept_id": "mitosis",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "CORRECT",
+      "outcome": "correct",
+      "reason": "matched_correct_anchor",
+      "score": 0.6581,
+      "text": "الميتوزي بيحافظ على عدد الكروموسومات، والأمشاج بتتعمل بالميوزي اللي بينصّف العدد.",
+      "ok": true
+    },
+    {
+      "id": "e074",
+      "concept_id": "derivative",
+      "kind": "correct",
+      "gold": "NONE",
+      "pred": "ABSTAIN",
+      "outcome": "abstain",
+      "reason": "below_threshold",
+      "score": 0.3201,
+      "text": "المشتقة بتدينا ميل المماس، والاتصال شرط لازم للاشتقاق بس مش كافي.",
+      "ok": false
+    }
+  ]
+}

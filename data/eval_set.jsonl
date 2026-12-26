@@ -1,0 +1,74 @@
+{"id":"e001","concept_id":"photosynthesis","text":"هو النبات أصلاً مش بياكل، هو بيشرب المية وبياخد الأكل اللي في الطين.","gold":"ph_food_from_soil","kind":"misconception"}
+{"id":"e002","concept_id":"photosynthesis","text":"السماد اللي بنحطه في الأرض هو غذاء النبات، الجذور بتمتصه وخلاص كده أكل.","gold":"ph_food_from_soil","kind":"misconception"}
+{"id":"e003","concept_id":"photosynthesis","text":"ثاني أكسيد الكربون جزيء فيه كربون وأكسجين، النبات بياخد الكربون ويعمل بيه السكر ويرمي الأكسجين الزيادة.","gold":"ph_o2_from_co2","kind":"misconception"}
+{"id":"e004","concept_id":"photosynthesis","text":"الأكسجين اللي بيطلع من الورقة هو نفس الأكسجين اللي كان متحد بالكربون في الغاز.","gold":"ph_o2_from_co2","kind":"misconception"}
+{"id":"e005","concept_id":"photosynthesis","text":"بالليل النبات بيتنفس زي الإنسان، وفي الصبح لما الشمس تطلع يبدأ يعمل أكل ويطلع أكسجين.","gold":"ph_day_night_split","kind":"misconception"}
+{"id":"e006","concept_id":"photosynthesis","text":"النهار للنبات بناء ضوئي والليل للتنفس، عشان كده مينفعش الاتنين يحصلوا في نفس الوقت.","gold":"ph_day_night_split","kind":"misconception"}
+{"id":"e007","concept_id":"photosynthesis","text":"الورقة بتزيد وزنها في النور لأن الضوء نفسه بيتحول لمادة جواها.","gold":"ph_light_is_material","kind":"misconception"}
+{"id":"e008","concept_id":"photosynthesis","text":"أنا فاهم إن الضوء عنصر من عناصر التفاعل زي المية وثاني أكسيد الكربون، بيدخل ويتحول لسكر.","gold":"ph_light_is_material","kind":"misconception"}
+{"id":"e009","concept_id":"photosynthesis","text":"النبات بياخد مية وثاني أكسيد كربون ويستخدم ضوء الشمس عشان يعمل سكر، والأكسجين بيطلع من تحلل المية.","gold":"NONE","kind":"correct"}
+{"id":"e010","concept_id":"photosynthesis","text":"الجذور بتاخد مية وأملاح معدنية، والكربون جاي من الهوا، والضوء بيدي الطاقة اللي بتتخزن في السكر.","gold":"NONE","kind":"correct"}
+{"id":"e011","concept_id":"photosynthesis","text":"البناء الضوئي مهم جداً للنبات وبيخليه يعيش ويكبر ويدينا الأكسجين اللي بنتنفسه.","gold":"NONE","kind":"vague"}
+{"id":"e012","concept_id":"photosynthesis","text":"هي عملية بتحصل في الورقة وبتحتاج شمس ومية وبتطلع أكسجين وسكر، بس مش فاكر التفاصيل.","gold":"NONE","kind":"vague"}
+{"id":"e013","concept_id":"newton2","text":"لما القوة تزيد السرعة تزيد على طول، عشان كده العربية اللي موتورها أقوى بتجري أسرع.","gold":"n2_force_means_speed","kind":"misconception"}
+{"id":"e014","concept_id":"newton2","text":"أنا عارف إن F=ma بس أنا فاهم إن a دي السرعة، يعني القوة بتحدد السرعة اللي الجسم بيوصلها.","gold":"n2_force_means_speed","kind":"misconception"}
+{"id":"e015","concept_id":"newton2","text":"الحاجة اللي قاعدة على الأرض ساكنة مفيش عليها قوى، لأن لو كان عليها قوة كانت اتحركت.","gold":"n2_still_means_no_force","kind":"misconception"}
+{"id":"e016","concept_id":"newton2","text":"لما بحط الموبايل على الترابيزة، هو ثابت فمفيش قوى بتأثر عليه.","gold":"n2_still_means_no_force","kind":"misconception"}
+{"id":"e017","concept_id":"newton2","text":"التسارع بيبقى في نفس اتجاه السرعة دايماً، يعني لو بتفرمل يبقى التسارع لقدام بس أقل.","gold":"n2_accel_along_motion","kind":"misconception"}
+{"id":"e018","concept_id":"newton2","text":"أي حاجة بتتحرك ليها تسارع موجب، والتباطؤ ده تسارع صغير مش عكسي.","gold":"n2_accel_along_motion","kind":"misconception"}
+{"id":"e019","concept_id":"newton2","text":"وزني 70 كيلو، والكتلة هي نفسها الوزن، الاتنين بيقيسوا كمية المادة في الجسم.","gold":"n2_mass_equals_weight","kind":"misconception"}
+{"id":"e020","concept_id":"newton2","text":"لو رحت القمر وزني هيقل، يعني كتلتي هتقل، لأن الجاذبية هناك أقل.","gold":"n2_mass_equals_weight","kind":"misconception"}
+{"id":"e021","concept_id":"newton2","text":"القوة المحصلة بتحدد التسارع، لو الجسم بسرعة ثابتة يبقى محصلة القوى صفر حتى لو سرعته عالية.","gold":"NONE","kind":"correct"}
+{"id":"e022","concept_id":"newton2","text":"الوزن قوة بالنيوتن وبيتغير مع الجاذبية، والكتلة بالكيلوجرام وثابتة في أي مكان.","gold":"NONE","kind":"correct"}
+{"id":"e023","concept_id":"newton2","text":"قانون نيوتن التاني من أهم قوانين الميكانيكا وبيشرح حركة الأجسام في الحياة اليومية.","gold":"NONE","kind":"vague"}
+{"id":"e024","concept_id":"newton2","text":"هو بيقول إن القوة والكتلة والتسارع مرتبطين ببعض في معادلة واحدة، وده اللي فاكره.","gold":"NONE","kind":"vague"}
+{"id":"e025","concept_id":"equilibrium","text":"لما التفاعل يوصل اتزان بيقف خالص، التركيزات بتثبت فمفيش حاجة بتحصل بعد كده.","gold":"eq_reaction_stops","kind":"misconception"}
+{"id":"e026","concept_id":"equilibrium","text":"الاتزان هو نهاية التفاعل، المتفاعلات خلصت أو النواتج اتملت والتفاعل وقف.","gold":"eq_reaction_stops","kind":"misconception"}
+{"id":"e027","concept_id":"equilibrium","text":"لو عايزين ناتج أكتر بنحط كاتاليز، لأنه بيخلي تفاعل أكتر يحصل في نفس الوقت.","gold":"eq_catalyst_yield","kind":"misconception"}
+{"id":"e028","concept_id":"equilibrium","text":"الكاتاليز بيقلل وقت التفاعل فبيطلع لنا كمية أكبر من الناتج في الآخر.","gold":"eq_catalyst_yield","kind":"misconception"}
+{"id":"e029","concept_id":"equilibrium","text":"أي ضغط على التفاعل بيحركه ناحية الحجم الأصغر، دي القاعدة وبتتطبق على كل التفاعلات.","gold":"eq_pressure_always","kind":"misconception"}
+{"id":"e030","concept_id":"equilibrium","text":"لو زودنا الضغط في تفاعل كل مواده صلبة، الاتزان هيتحرك ناحية المادة اللي حجمها أقل.","gold":"eq_pressure_always","kind":"misconception"}
+{"id":"e031","concept_id":"equilibrium","text":"لما نرفع الحرارة التفاعل بيبقى أسرع فالناتج بيزيد، وده بيحصل في كل التفاعلات.","gold":"eq_heat_always_more_product","kind":"misconception"}
+{"id":"e032","concept_id":"equilibrium","text":"الحرارة بتزود معدل التفاعل الأمامي فالاتزان بيتحرك ناحية النواتج دايماً.","gold":"eq_heat_always_more_product","kind":"misconception"}
+{"id":"e033","concept_id":"equilibrium","text":"الاتزان معناه إن تركيز المتفاعلات يساوي تركيز النواتج، يعني نص ونص.","gold":"eq_equal_amounts","kind":"misconception"}
+{"id":"e034","concept_id":"equilibrium","text":"لما الكميات اللي داخلة تساوي الكميات اللي طالعة يبقى ده الاتزان.","gold":"eq_equal_amounts","kind":"misconception"}
+{"id":"e035","concept_id":"equilibrium","text":"الاتزان ديناميكي، المعدلين متساويين والتركيزات ثابتة، لكن التفاعل لسه شغال في الاتجاهين.","gold":"NONE","kind":"correct"}
+{"id":"e036","concept_id":"equilibrium","text":"لو رفعنا الحرارة في تفاعل طارد للحرارة، الاتزان بيروح ناحية المتفاعلات لأن الحرارة تعتبر ناتج.","gold":"NONE","kind":"correct"}
+{"id":"e037","concept_id":"equilibrium","text":"لوشاتلييه بيقول إن النظام بيقاوم أي تغيير بيحصل عليه، وده مهم في الكيمياء.","gold":"NONE","kind":"vague"}
+{"id":"e038","concept_id":"mitosis","text":"الانقسام الميتوزي بيطلع 4 خلايا، كل واحدة فيها نص عدد الكروموسومات.","gold":"mit_four_cells","kind":"misconception"}
+{"id":"e039","concept_id":"mitosis","text":"الميتوزي بيطلع أربع خلايا بنفس الشكل، عشان كده بيستخدم في التكاثر.","gold":"mit_four_cells","kind":"misconception"}
+{"id":"e040","concept_id":"mitosis","text":"الميتوزي هو اللي بيعمل الحيوان المنوي والبويضة، وبينقل صفات الأب والأم.","gold":"mit_in_gametes","kind":"misconception"}
+{"id":"e041","concept_id":"mitosis","text":"الخلايا الجنسية بتتقسم بالانقسام الميتوزي عشان الصفات تفضل زي ما هي.","gold":"mit_in_gametes","kind":"misconception"}
+{"id":"e042","concept_id":"mitosis","text":"الكروموسومات بتتضاعف في الطور التمهيدي التاني قبل ما تروح للاستوائي.","gold":"mit_dna_in_prophase2","kind":"misconception"}
+{"id":"e043","concept_id":"mitosis","text":"التضاعف بيحصل في أول طور من الميتوزي، وده التمهيدي التاني بعد ما الكروموسومات تترتب.","gold":"mit_dna_in_prophase2","kind":"misconception"}
+{"id":"e044","concept_id":"mitosis","text":"انقسام السيتوبلازم بيحصل بنفس الطريقة في النبات والحيوان، الخلية بتتقفل من النص.","gold":"mit_cytokinesis_same","kind":"misconception"}
+{"id":"e045","concept_id":"mitosis","text":"الخلية النباتية والحيوانية الاتنين بيتعمل فيهم حلقة انقباضية بتقسم الخلية نصين.","gold":"mit_cytokinesis_same","kind":"misconception"}
+{"id":"e046","concept_id":"mitosis","text":"الميتوزي بيطلع خليتين بنفس العدد 2n، والميوزي هو اللي بيطلع أربع خلايا بنص العدد.","gold":"NONE","kind":"correct"}
+{"id":"e047","concept_id":"mitosis","text":"الـDNA بيتضاعف في الطور البيني قبل الانقسام، والنبات بيعمل صفيحة خلوية لأن جداره صلب.","gold":"NONE","kind":"correct"}
+{"id":"e048","concept_id":"mitosis","text":"الانقسام الميتوزي مهم للنمو وبيحصل في خلايا الجسم، بس الأطوار مش حافظها.","gold":"NONE","kind":"vague"}
+{"id":"e049","concept_id":"derivative","text":"المشتقة عند نقطة هي قيمة الدالة عند النقطة، يعني f'(2) نعوض بـ2 في f ونطلع الناتج.","gold":"der_equals_value","kind":"misconception"}
+{"id":"e050","concept_id":"derivative","text":"المشتقة هي نفس f بس بشكل تاني، فبتطلع نفس الرقم في الآخر.","gold":"der_equals_value","kind":"misconception"}
+{"id":"e051","concept_id":"derivative","text":"المشتقة هي الميل بين نقطتين، بنقسم التغير في y على التغير في x.","gold":"der_two_points","kind":"misconception"}
+{"id":"e052","concept_id":"derivative","text":"المشتقة بتدينا الميل بين أي نقطتين على المنحنى، زي الوتر كده.","gold":"der_two_points","kind":"misconception"}
+{"id":"e053","concept_id":"derivative","text":"طالما الدالة متصلة عند نقطة يبقى ليها مشتقة عندها، الاتصال كفاية.","gold":"der_continuous_implies_diff","kind":"misconception"}
+{"id":"e054","concept_id":"derivative","text":"أنا فاهم إن كل دالة متصلة بتتشتق، لأن مفيش قفزة أو قطع فيها.","gold":"der_continuous_implies_diff","kind":"misconception"}
+{"id":"e055","concept_id":"derivative","text":"لو المشتقة سالبة يبقى الدالة قيمتها سالبة، لأن الميل سالب معناها تحت الصفر.","gold":"der_sign_equals_value_sign","kind":"misconception"}
+{"id":"e056","concept_id":"derivative","text":"المشتقة السالبة بتقولي إن الدالة تحت محور x عند النقطة دي.","gold":"der_sign_equals_value_sign","kind":"misconception"}
+{"id":"e057","concept_id":"derivative","text":"المشتقة هي ميل المماس عند نقطة، وبتدينا معدل التغير مش قيمة الدالة.","gold":"NONE","kind":"correct"}
+{"id":"e058","concept_id":"derivative","text":"الدالة |x| متصلة عند صفر بس مش قابلة للاشتقاق، لأن الميل من اليمين غير الميل من الشمال.","gold":"NONE","kind":"correct"}
+{"id":"e059","concept_id":"derivative","text":"المشتقة موضوع كبير في الرياضة وليها قواعد كتير، وأنا لسه بذاكرها.","gold":"NONE","kind":"vague"}
+{"id": "e060", "concept_id": "photosynthesis", "text": "البناء الضوئي بتحصل في الورقة وبتحتاج كلوروفيل، وساعات بتتأثر بالحرارة والضوء.", "gold": "NONE", "kind": "vague"}
+{"id": "e061", "concept_id": "photosynthesis", "text": "أنا فاكر إن البناء الضوئي مهم للبيئة والنبات، بس مش فاكر الخطوات بالظبط.", "gold": "NONE", "kind": "vague"}
+{"id": "e062", "concept_id": "newton2", "text": "قانون نيوتن التاني بيقول إن فيه علاقة بين القوة والحركة، وده اللي بيخلي الأجسام تتحرك.", "gold": "NONE", "kind": "vague"}
+{"id": "e063", "concept_id": "newton2", "text": "التسارع والكتلة والقوة حاجات ليها علاقة ببعض، ونيوتن هو اللي اكتشف العلاقة دي.", "gold": "NONE", "kind": "vague"}
+{"id": "e064", "concept_id": "equilibrium", "text": "الاتزان حاجة بتحصل في التفاعلات الانعكاسية وليها علاقة بالحرارة والضغط.", "gold": "NONE", "kind": "vague"}
+{"id": "e065", "concept_id": "equilibrium", "text": "مبدأ لوشاتلييه مهم في الصناعة عشان بيحسّن إنتاج المواد، وده اللي فاكره.", "gold": "NONE", "kind": "vague"}
+{"id": "e066", "concept_id": "mitosis", "text": "الميتوزي ليه أطوار كتير وكل طور ليه اسم، وأنا مش فاكرهم كلهم.", "gold": "NONE", "kind": "vague"}
+{"id": "e067", "concept_id": "mitosis", "text": "الانقسام مهم للنمو ولتجديد الخلايا التالفة، وده اللي أعرفه عن الموضوع.", "gold": "NONE", "kind": "vague"}
+{"id": "e068", "concept_id": "derivative", "text": "المشتقة بتستخدم في الفيزياء عشان نعرف السرعة والتسارع من موضع الجسم.", "gold": "NONE", "kind": "vague"}
+{"id": "e069", "concept_id": "derivative", "text": "المشتقة ليها قواعد زي قاعدة الضرب والقسمة وبنستخدمها في حل المسائل.", "gold": "NONE", "kind": "vague"}
+{"id": "e070", "concept_id": "photosynthesis", "text": "النبات بيصنع السكر بنفسه، والمواد الخام جاية من الهوا والمية، والضوء بيدي الطاقة.", "gold": "NONE", "kind": "correct"}
+{"id": "e071", "concept_id": "newton2", "text": "القوة بتغير السرعة بمقدار واتجاه، والكتلة هي اللي بتقاوم التغيير ده.", "gold": "NONE", "kind": "correct"}
+{"id": "e072", "concept_id": "equilibrium", "text": "عند الاتزان المعدلين متساويين، ولو غيرنا الحرارة أو الضغط أو التركيز النظام بيرد ويوصل لاتزان جديد.", "gold": "NONE", "kind": "correct"}
+{"id": "e073", "concept_id": "mitosis", "text": "الميتوزي بيحافظ على عدد الكروموسومات، والأمشاج بتتعمل بالميوزي اللي بينصّف العدد.", "gold": "NONE", "kind": "correct"}
+{"id": "e074", "concept_id": "derivative", "text": "المشتقة بتدينا ميل المماس، والاتصال شرط لازم للاشتقاق بس مش كافي.", "gold": "NONE", "kind": "correct"}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قولها بكلامك - شرح الطالب بيكشف الفهم الغلط</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark">ق</span>
+      <div>
+        <h1>قولها بكلامك</h1>
+        <p class="tag">مش امتحان. اشرح الفكرة بكلامك، وإحنا نقولك الفكرة الغلط اللي ورا كلامك، ونسألك سؤال واحد يوضّحها.</p>
+      </div>
+    </div>
+    <div class="engine" id="engineBadge" title="المحرك اللي شغال دلوقتي">…</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 1. choose a concept -->
+  <section id="step-concept" class="step">
+    <h2 class="step-title">١. اختار فكرة</h2>
+    <p class="hint">خمس أفكار من منهج ثانوي مصري، وكل واحدة ليها مكتبة أفكار غلط مكتوبة بإيدنا.</p>
+    <div class="grid" id="conceptGrid"></div>
+  </section>
+
+  <!-- 2. first explanation -->
+  <section id="step-write" class="step" hidden>
+    <h2 class="step-title">٢. اشرحها بكلامك انت</h2>
+    <div class="concept-chip" id="conceptChip"></div>
+    <textarea id="answer" rows="6" placeholder="اكتب الشرح بالمصري عادي، زي ما هتقولها لصاحبك..."></textarea>
+    <div class="row">
+      <span class="hint" id="counter">٠ كلمة</span>
+      <button class="primary" id="btnDiagnose">شوف فهمي</button>
+    </div>
+  </section>
+
+  <!-- 3. diagnosis -->
+  <section id="step-result" class="step" hidden>
+    <h2 class="step-title">٣. اللي كلامك بيقوله</h2>
+    <div id="resultCard"></div>
+    <div class="why" id="whyPanel"></div>
+    <div class="row end">
+      <button class="ghost" id="btnRestart">فكرة تانية</button>
+      <button class="primary" id="btnSecond">جرّب تشرح تاني</button>
+    </div>
+  </section>
+
+  <!-- 4. second attempt -->
+  <section id="step-second" class="step" hidden>
+    <h2 class="step-title">٤. اشرح تاني بعد السؤال</h2>
+    <div class="probe-reminder" id="probeReminder"></div>
+    <textarea id="answer2" rows="6" placeholder="اكتب الشرح التاني..."></textarea>
+    <div class="row">
+      <span class="hint">الشرح الأول محفوظ عشان نقارن</span>
+      <button class="primary" id="btnCompare">قارن الشرحين</button>
+    </div>
+  </section>
+
+  <!-- 5. what moved -->
+  <section id="step-compare" class="step" hidden>
+    <h2 class="step-title">٥. إيه اللي اتغيّر</h2>
+    <div id="compareCard"></div>
+    <div class="row end">
+      <button class="ghost" id="btnRestart2">فكرة تانية</button>
+      <button class="ghost" id="btnAgain">أعيد من الأول</button>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span id="libStats"></span>
+    <span>كل حاجة بتشتغل على الجهاز، بدون إنترنت وبدون أي مفتاح API.</span>
+  </footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
