@@ -16,6 +16,8 @@ and asks a clarifying question. It never invents a misconception it cannot see.
 > الفكرة: الطالب يشرح الفكرة بكلامه، والأداة تقولّه الفكرة الغلط اللي ورا كلامه،
 > وتسأله سؤال واحد يوضّحها. لو مش متأكدة، بتقول مش متأكدة بدل ما تخمّن.
 
+![The diagnosis screen: the misconception behind the explanation, why it is wrong, one discriminating question, and the scores behind the verdict](screenshots/02-diagnosis.png)
+
 ---
 
 ## The gap it fills
